@@ -18,6 +18,7 @@ import random
 from rcon.source import rcon as rcon_send
 
 
+
 load_dotenv()
 #note
 BOT_TOKEN = os.environ.get('BOT_TOKEN')
@@ -36,6 +37,13 @@ TF2_RCON_HOST = os.environ.get('TF2_RCON_HOST')
 TF2_RCON_PORT = int(os.environ.get('TF2_RCON_PORT', '27015'))
 TF2_RCON_PASSWORD = os.environ.get('TF2_RCON_PASSWORD') 
 TF2_ADMIN_ROLE_IDS = {1537193138693607465}
+
+intents = discord.Intents.default()
+intents.message_content = True
+intents.guilds = True
+intents.members = True
+
+
 
 
 kittycons = [
@@ -1069,6 +1077,77 @@ async def tf2unban(ctx: commands.Context, steamid: str):
         await ctx.reply(f"Failed to send unban command: {e}")
 
 
+
+@bot.hybrid_command(name="toy_roulette", description="randomly select a toyz member")
+async def roulette(ctx: commands.Context):
+
+    if not ctx.guild or ctx.guild.id != 1377545201156886600:
+        await ctx.reply("This command is not available")
+        return
+    
+    members = [
+        member async for member in ctx.guild.fetch_members(limit=None)
+        if not member.bot
+    ]
+
+    if not members:
+        await ctx.reply("no eligible members found")
+        return
+
+    # pick winner 
+    winner = random.choice(members)
+
+
+    # roulette animation
+    animation = await ctx.reply("**roulette**\n\nselecting a member...")
+
+    for i in range(8):
+        spinning_member = random.choice(members)
+
+        await animation.edit(
+            content=(
+                f"*toyz roulette*\n\n"
+                f"selecting... **{discord.utils.escape_markdown(spinning_member.display_name)}"
+            )
+        )
+
+        await asyncio.sleep(0.4 + (i * 0.08))
+
+    # reveal winner
+    await animation.edit(
+        content=(
+            f"{winner.mention} has been chosen ! :o\n"
+        )
+    )
+    item_key = next(
+        (
+            key for key in give_items
+            if key.lower() in {
+                winner.name.lower(),
+                winner.display_name.lower()
+            }
+        ),
+        None
+    )
+    if not item_key:
+        return
+
+    item = random.choice(give_items[item_key])
+    choice = random.choice(item["content"])
+
+    if item["type"] == "text":
+        await ctx.send(choice)
+
+    elif item["type"] in ("file", "gif"):
+        if item["type"] == "gif" and choice.startswith("http"):
+            await ctx.send(choice)
+        elif os.path.exists(choice):
+            await ctx.send(file=discord.File(choice))
+        else:
+            await ctx.send("guh something went wrong")
+
+    elif item["type"] == "url":
+        await ctx.send(choice)
 
 @bot.hybrid_command(name='tf2status', description="Show current TF2 server status")
 async def tf2status(ctx: commands.Context):
