@@ -38,11 +38,6 @@ TF2_RCON_PORT = int(os.environ.get('TF2_RCON_PORT', '27015'))
 TF2_RCON_PASSWORD = os.environ.get('TF2_RCON_PASSWORD') 
 TF2_ADMIN_ROLE_IDS = {1537193138693607465}
 
-intents = discord.Intents.default()
-intents.message_content = True
-intents.guilds = True
-intents.members = True
-
 
 
 
@@ -513,6 +508,8 @@ def time_format_check_and_convert(time_str):
 intents = discord.Intents.default()
 intents.message_content = True  
 intents.guilds = True 
+intents.members = True
+
 
 bot = commands.Bot(command_prefix='!', intents=intents)
 app = Flask(__name__)
