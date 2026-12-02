@@ -202,6 +202,9 @@ quotes = [
 give_items = {
     "carter": [
         {
+            "discord_id": 296787239982071809,
+        },
+        {
             "type": "text",
             "content": [
                 "🐐",
@@ -216,29 +219,42 @@ give_items = {
     ],
     "pickle": [
         {
+            "discord_id": 528397495190028289,
+        },
+        {
             "type": "file",
             "content": ["videos/pickle.mp4", "images/pickle2.png", "gifs/pickle1.gif","images/pickle3.jpg","images/points.png","images/sostands.png","images/staresyou.png","images/thoughtlessbeing.jpg","images/yearyear.png","images/asciimaid.jpg","images/elecmaid.jpg","images/glowingbabything.png","images/kittywonder.jpg","images/myebroom.jpg","images/vlc.png","gifs/strumfast.gif","videos/dapicklelighter.mp4","images/biologicalwaste.png","images/compactdivine.jpg","images/deceased_bunny.png","images/mynameispluto.jpg","images/paperbag_ch.png","images/roecomplex.jpg","images/roverdose.png","gifs/pickle2.gif"],
         }
     ],
     "julia": [
         {
+            "discord_id": 289590436509777921,
+        },
+        {
             "type": "file",
             "content": ["gifs/julia1.gif", "gifs/julia2.gif", "gifs/julia3.gif", "gifs/julia4.gif","gifs/julia5.gif","gifs/julia6.gif","images/julia1.png","images/julia2.jpg","images/julia3.png","images/julia4.jpg","images/julia5.jpg","images/julia6.jpg","gifs/julia7.gif","gifs/julia8.gif","gifs/julia9.gif","gifs/julia10.gif","gifs/julia11.gif",]
         }
     ],
     "marcie": [
+
         {
             "type": "file",
             "content": ["gifs/julia1.gif", "gifs/julia2.gif", "gifs/julia3.gif", "gifs/julia4.gif","gifs/julia5.gif","gifs/julia6.gif","images/julia1.png","images/julia2.jpg","images/julia3.png","images/julia4.jpg","images/julia5.jpg","images/julia6.jpg","gifs/julia7.gif","gifs/julia8.gif","gifs/julia9.gif","gifs/julia10.gif","gifs/julia11.gif",]
         }
     ],
-    "haidi": [
+    "heidi": [
+        {
+            "discord_id": 1087556154097414226,
+        },
         {
             "type":"file",
-            "content":["gifs/haidi1.gif","gifs/haidi2.gif","gifs/haidi3.gif","images/haidi1.png","images/haidi2.png"]
+            "content":["gifs/heidi1.gif","gifs/heidi2.gif","gifs/heidi3.gif","images/heidi1.png","images/heidi2.png"]
         }
     ],
     "dizzy": [
+        {
+            "discord_id": 932976513798774786,
+        },
         {
             "type": "file",
             "content": ["gifs/dizzy1.gif","gifs/dizzy2.gif","gifs/dizzy3.gif","gifs/dizzy4.gif","images/dizzy1.jpg"]
@@ -252,17 +268,26 @@ give_items = {
     # ],
     "vis": [
         {
+            "discord_id": 395313458612142081,
+        },
+        {
             "type": "file",
             "content":["gifs/vis13.gif","images/vis9.png","gifs/vis1.gif","gifs/vis2.gif","gifs/vis3.gif","gifs/vis4.gif","gifs/vis5.gif","gifs/vis6.gif","gifs/vis7.gif","gifs/vis8.gif","gifs/vis9.gif","gifs/vis10.gif","gifs/vis11.gif","gifs/vis12.gif","images/vis3.jpg","images/vis7.jpg","images/vis8.jpg","gifs/vis3.gif"]
         }
     ],
     "sylvie": [
         {
+            "discord_id": 325571089172529153,
+        },
+        {
             "type":"file",
             "content":["images/sylvie1.jpg","images/sylvie2.png","images/sylvie3.jpg","images/sylvie4.jpg","images/sylvie5.jpg","images/sylvie6.jpg","gifs/sylvie1.gif","gifs/sylvie2.gif","gifs/sylvie3.gif","gifs/sylvie4.gif","gifs/sylvie5.gif","gifs/sylvie6.gif","gifs/sylvie7.gif","gifs/sylvie8.gif","gifs/sylvie9.gif","gifs/sylvie10.gif",]
         }
     ],
     "oixo": [
+        {
+            "discord_id": 195691726214660097,
+        },
         {
             "type":"file",
             "content":["gifs/oixo1.gif","images/oixo1.png"]
@@ -271,11 +296,17 @@ give_items = {
 
     "mellohi": [
         {
+            "discord_id": 770848719981510667,
+        },
+        {
             "type":"file",
             "content":["images/mellohi4.jpg","images/mellohi5.jpg","images/mellohi6.jpg","images/mellohi7.png","images/mellohi8.png"]
         }
     ],
     "two": [
+        {
+            "discord_id": 248748593609965568,
+        },
         {
             "type":"file",
             "content":["gifs/two1.gif","gifs/two2.gif","gifs/two3.gif","gifs/two4.gif","gifs/two5.gif","gifs/two6.gif","gifs/two7.gif","gifs/two8.gif","gifs/two9.gif","gifs/two10.gif","gifs/two11.gif","gifs/two12.gif","gifs/two13.gif","gifs/two14.gif","gifs/two15.gif","gifs/two16.gif"]
@@ -283,11 +314,17 @@ give_items = {
     ],
     "man-e": [
         {
+            "discord_id": 94199388783521792,
+        },
+        {
             "type":"file",
             "content":["gifs/man1.gif","gifs/man2.gif","gifs/man3.gif","gifs/man4.gif","gifs/man5.gif","gifs/man7.gif","gifs/man8.gif","gifs/man9.gif","gifs/man10.gif","gifs/man11.gif","gifs/man12.gif","gifs/man13.gif","gifs/man14.gif","gifs/man15.gif","gifs/man16.gif","gifs/man17.gif","gifs/man18.gif","gifs/man19.gif","gifs/man20.gif"]
         }
     ],
     "steppa": [
+        {
+            "discord_id": 292868763232239629,
+        },
         {
             "type":"file",
             "content":["gifs/steppa1.gif","gifs/steppa2.gif","gifs/steppa3.gif","gifs/steppa4.gif","gifs/steppa5.gif","gifs/steppa6.gif"]
@@ -295,11 +332,17 @@ give_items = {
     ],
     "yuri": [
         {
+            "discord_id": 94264349027217408,
+        },
+        {
             "type":"file",
             "content":["gifs/yuri1.gif","gifs/yuri2.gif","gifs/yuri3.gif","gifs/yuri4.gif","gifs/yuri5.gif","gifs/yuri6.gif"]
         }
     ],
     "mub": [
+        {
+            "discord_id": 551990011319549953,
+        },
         {
             "type":"file",
             "content":["gifs/mub1.gif","gifs/mub2.gif","gifs/mub3.gif","gifs/mub4.gif","gifs/mub5.gif","gifs/mub6.gif","gifs/mub7.gif","gifs/mub8.gif","gifs/mub9.gif","gifs/mub10.gif","gifs/mub11.gif","gifs/mub12.gif","gifs/mub13.gif","gifs/mub14.gif","gifs/mub15.gif","gifs/mub16.gif","gifs/mub17.gif","gifs/mub18.gif","gifs/mub19.gif","gifs/mub20.gif","gifs/mub21.gif","gifs/mub22.gif","gifs/mub23.gif","gifs/mub24.gif","gifs/mub25.gif","gifs/mub26.gif","gifs/mub27.gif","gifs/mub28.gif","gifs/mub29.gif","gifs/mub30.gif","gifs/mub31.gif","gifs/mub32.gif","gifs/mub33.gif","gifs/mub34.gif","gifs/mub35.gif","gifs/mub36.gif",]
@@ -307,11 +350,17 @@ give_items = {
     ],
     "kleitor": [
         {
+            "discord_id": 167423819940757504,
+        },
+        {
             "type":"file",
             "content":["gifs/kleitor1.gif","gifs/kleitor2.gif","gifs/kleitor3.gif","gifs/kleitor4.gif","gifs/kleitor5.gif","gifs/kleitor6.gif","gifs/kleitor7.gif","gifs/kleitor8.gif","gifs/kleitor9.gif","gifs/kleitor10.gif","gifs/kleitor11.gif","gifs/kleitor12.gif"]
         }
     ],
     "rat": [
+        {
+            "discord_id": 587018992443719701,
+        },
         {
             "type":"file",
             "content":["gifs/rat1.gif","gifs/rat2.gif","gifs/rat3.gif","gifs/rat4.gif","gifs/rat5.gif","gifs/rat6.gif","gifs/rat7.gif","gifs/rat8.gif","gifs/rat9.gif","gifs/rat10.gif"]
@@ -319,17 +368,24 @@ give_items = {
     ],
     "hank": [
         {
+            "discord_id": 141317623710351360,
+        },
+        {
             "type":"file",
             "content":["gifs/hank1.gif","gifs/hank2.gif","gifs/hank3.gif","gifs/hank4.gif","gifs/hank5.gif","gifs/hank6.gif","gifs/hank7.gif","gifs/hank8.gif","gifs/hank9.gif","gifs/hank10.gif","gifs/hank11.gif","gifs/hank12.gif","gifs/hank13.gif","gifs/hank14.gif","gifs/hank15.gif","gifs/hank16.gif","gifs/hank17.gif","gifs/hank18.gif","gifs/hank19.gif","gifs/hank20.gif","images/hank1.jpg", "images/hank2.png"]
         }
     ],
     "aleena": [
+
         {
             "type":"file",
             "content":["images/aleena1.png","images/aleena2.png","images/aleena3.png","images/aleena4.png","images/aleena5.png","images/aleena6.png","images/aleena7.png","images/aleena8.png","images/aleena9.png","images/aleena10.jpg","images/aleena11.jpg","images/aleena12.jpg","images/aleena13.png","images/aleena14.jpg","gifs/aleena1.gif","gifs/aleena2.gif","videos/aleena1.mp4","videos/aleena2.mp4","videos/aleena3.mp4","videos/aleena4.mp4"]
         }
     ],
     "avery":[
+        {
+            "discord_id": 281882611092029440,
+        },
         {
             "type":"file",
             "content":["images/avery1.jpg","images/avery2.jpg","images/avery3.png","images/avery4.jpg","images/avery5.jpg","images/avery7.png","images/avery8.png","images/avery9.jpg","images/avery10.png","images/avery11.png","images/avery12.jpg","images/avery13.png","images/avery14.jpg","images/avery15.jpg","images/avery16.jpg","images/avery17.png","images/avery18.png","images/avery19.jpg","images/avery20.png","gifs/avery1.gif","gifs/avery2.gif","gifs/avery3.gif"]
@@ -338,11 +394,17 @@ give_items = {
     ],
     "elphelt":[
         {
+            "discord_id": 295184607702417408,
+        },
+        {
             "type":"file",
             "content":["images/elphelt1.jpg","images/elphelt2.jpg","images/elphelt3.jpg","images/elphelt4.jpg","images/elphelt5.jpg","images/elphelt6.jpg","images/elphelt7.jpg","images/elphelt8.jpg","images/elphelt9.jpg","images/elphelt10.jpg","images/elphelt11.jpg","videos/elphelt1.mp4","videos/elphelt2.mp4","videos/elphelt3.mp4","videos/elphelt4.mp4","videos/elphelt5.mp4"]
         }
     ],
     "roo":[
+        {
+            "discord_id": 420960325723226115,
+        },
         {
             "type":"file",
             "content":["gifs/roo1.gif","gifs/roo2.gif","gifs/roo3.gif","gifs/roo4.gif","gifs/roo5.gif","gifs/roo6.gif","gifs/roo7.gif","gifs/roo8.gif"]
@@ -350,11 +412,17 @@ give_items = {
     ],
     "gussy":[
         {
+            "discord_id": 1000482225046958160,
+        },
+        {
             "type":"file",
             "content":["gifs/gussy1.gif","gifs/gussy3.gif","gifs/gussy4.gif","gifs/gussy5.gif","images/gussy1.jpg"]
         }
     ],
     "eri":[
+        {
+            "discord_id": 161859138396225537,
+        },
         {
             "type":"file",
             "content":["gifs/eri1.gif","gifs/eri2.gif","gifs/eri3.gif"]
@@ -362,17 +430,26 @@ give_items = {
     ],
     "jem":[
         {
+            "discord_id": 405852429410893826,
+        },
+        {
             "type":"file",
             "content":["gifs/jem1.gif","gifs/jem2.gif","gifs/jem3.gif","gifs/jem4.gif","images/jem1.png"]
         }
     ],
     "pepper":[
         {
+            "discord_id": 131837358176862208,
+        },
+        {
             "type":"file",
             "content":["images/pepper1.png","images/pepper2.png","gifs/pepper1.gif","gifs/pepper2.gif","gifs/pepper3.gif","gifs/pepper4.gif"]
         }
     ],
     "wibee":[
+        {
+            "discord_id": 1402126228281884674,
+        },
         {
             "type":"file",
             "content":["gifs/wibee1.gif","gifs/wibee2.gif","gifs/wibee3.gif","gifs/wibee4.gif","gifs/wibee5.gif","gifs/wibee6.gif"]
@@ -1082,24 +1159,22 @@ async def tf2unban(ctx: commands.Context, steamid: str):
 async def roulette(ctx: commands.Context):
 
     if not ctx.guild or ctx.guild.id != 1377545201156886600:
-        await ctx.reply("This command is not available")
+        await ctx.reply("This command is not available.")
         return
-    
+
     members = [
         member async for member in ctx.guild.fetch_members(limit=None)
         if not member.bot
     ]
 
     if not members:
-        await ctx.reply("no eligible members found")
+        await ctx.reply("No eligible members found.")
         return
 
-    # pick winner 
     winner = random.choice(members)
 
-
-    # roulette animation
-    animation = await ctx.reply("**roulette**\n\nselecting a member...")
+    # start animation
+    animation = await ctx.reply("**toyz roulette**\n\nselecting a member...")
 
     for i in range(8):
         spinning_member = random.choice(members)
@@ -1107,46 +1182,57 @@ async def roulette(ctx: commands.Context):
         await animation.edit(
             content=(
                 f"*toyz roulette*\n\n"
-                f"selecting... **{discord.utils.escape_markdown(spinning_member.display_name)}"
+                f"selecting... **{discord.utils.escape_markdown(spinning_member.display_name)}**"
             )
         )
 
         await asyncio.sleep(0.4 + (i * 0.08))
 
-    # reveal winner
+
     await animation.edit(
-        content=(
-            f"{winner.mention} has been chosen ! :o\n"
-        )
+        content=f"{winner.mention} has been chosen! :o"
     )
-    item_key = next(
+
+    matched_person = next(
         (
-            key for key in give_items
-            if key.lower() in {
-                winner.name.lower(),
-                winner.display_name.lower()
-            }
+            entry
+            for entry in give_items.values()
+            if entry and entry[0].get("discord_id") == winner.id
         ),
         None
     )
-    if not item_key:
+
+    if not matched_person:
         return
 
-    item = random.choice(give_items[item_key])
-    choice = random.choice(item["content"])
+    available_items = matched_person[1:]
 
-    if item["type"] == "text":
+    if not available_items:
+        return
+
+    random_item = random.choice(available_items)
+
+    if not random_item.get("content"):
+        return
+
+    choice = random.choice(random_item["content"])
+    item_type = random_item.get("type")
+
+    # Send the selected item
+    if item_type == "text":
         await ctx.send(choice)
 
-    elif item["type"] in ("file", "gif"):
-        if item["type"] == "gif" and choice.startswith("http"):
+    elif item_type in ("file", "gif"):
+        if item_type == "gif" and choice.startswith("http"):
             await ctx.send(choice)
+
         elif os.path.exists(choice):
             await ctx.send(file=discord.File(choice))
-        else:
-            await ctx.send("guh something went wrong")
 
-    elif item["type"] == "url":
+        else:
+            await ctx.send("Guh, something went wrong.")
+
+    elif item_type == "url":
         await ctx.send(choice)
 
 @bot.hybrid_command(name='tf2status', description="Show current TF2 server status")
