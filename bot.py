@@ -322,7 +322,7 @@ give_items = {
         },
         {
             "type":"file",
-            "content":["gifs/steppa1.gif","gifs/steppa2.gif","gifs/steppa3.gif","gifs/steppa4.gif","gifs/steppa5.gif","steppa1.jpg","steppa2.PNG"]
+            "content":["gifs/steppa1.gif","gifs/steppa2.gif","gifs/steppa3.gif","gifs/steppa4.gif","gifs/steppa5.gif","images/steppa1.jpg","images/steppa2.PNG"]
         }
     ],
     "yuri": [
