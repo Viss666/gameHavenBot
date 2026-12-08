@@ -453,6 +453,29 @@ give_items = {
 
 }# what the hell
 
+
+def random_oomf_name():
+    return random.choice([k for k in give_items if k != "marcie"])
+
+def pick_item(name: str):
+    """Pick a random content entry for a person, skipping the discord_id entry."""
+    entries = [e for e in give_items[name] if "content" in e]
+    item = random.choice(entries)
+    return item, random.choice(item["content"])
+
+async def deliver(send, item, choice):
+    """`send` is channel.send or message.reply."""
+    item_type = item.get("type")
+    if item_type in ("text", "url"):
+        await send(choice)
+    elif item_type in ("file", "gif"):
+        if item_type == "gif" and choice.startswith("http"):
+            await send(choice)
+        elif os.path.exists(choice):
+            await send(file=discord.File(choice))
+        else:
+            await send("guh something went wrong")
+
 random_times = []
 
 
@@ -581,33 +604,10 @@ async def send_quotes():
 
     if current_time in random_times:
 
-        valid_keys = [key for key in give_items.keys() if key != "marcie"]
-        random_oomf = random.choice(valid_keys)
-        item = random.choice(give_items[random_oomf])
-        choice = random.choice(item["content"])
+        item, choice = pick_item(random_oomf_name())
         channel = bot.get_channel(TEAM_TOYS_GENERAL_CHANNEL_ID)
-
-        if item["type"] == "text":
-            await channel.send(choice)
-
-        elif item["type"] == "file":
-            if os.path.exists(choice):
-                file = discord.File(choice)
-                await channel.send(file=file)
-            else:
-                await channel.send("guh something went wrong")
-
-        elif item["type"] == "gif":
-            if choice.startswith("http"):
-                await channel.send(choice)
-            elif os.path.exists(choice):
-                file = discord.File(choice)
-                await channel.send(file=file)
-            else:
-                await channel.send("guh something went wrong")
-
-        elif item["type"] == "url":
-            await channel.send(choice)
+        if channel:
+            await deliver(channel.send, item, choice)
 
         # quote = random.choice(quotes)
         # channel = bot.get_channel(TEAM_TOYS_GENERAL_CHANNEL_ID)
@@ -686,33 +686,10 @@ async def on_message(message):
             await message.reply("guh something went wrong")
 
     elif "send oomf" in message.content.lower() and message.channel.id == TEAM_TOYS_BOT_CHANNEL_ID:
-        valid_keys = [key for key in give_items.keys() if key != "marcie"]
-        random_oomf = random.choice(valid_keys)
-        item = random.choice(give_items[random_oomf])
-        choice = random.choice(item["content"])
+        item, choice = pick_item(random_oomf_name())
         channel = bot.get_channel(TEAM_TOYS_GENERAL_CHANNEL_ID)
-
-        if item["type"] == "text":
-            await channel.send(choice)
-
-        elif item["type"] == "file":
-            if os.path.exists(choice):
-                file = discord.File(choice)
-                await channel.send(file=file)
-            else:
-                await channel.send("guh something went wrong")
-
-        elif item["type"] == "gif":
-            if choice.startswith("http"):
-                await channel.send(choice)
-            elif os.path.exists(choice):
-                file = discord.File(choice)
-                await channel.send(file=file)
-            else:
-                await channel.send("guh something went wrong")
-
-        elif item["type"] == "url":
-            await channel.send(choice)
+        if channel:
+            await deliver(channel.send, item, choice)
 
     elif message.content.lower().startswith("transmit ") and message.channel.id == TEAM_TOYS_BOT_CHANNEL_ID:
         # Get the text after "transmit "
@@ -736,66 +713,17 @@ async def on_message(message):
         if item_name == "list":
             names_list = []
             for name, items in give_items.items():
-                total_content = sum(len(entry["content"]) for entry in items)
+                total_content = sum(len(entry.get("content", [])) for entry in items)
                 names_list.append(f"- *{name}* ({total_content})")
-
-            response = "__**oomf list**__\n" + "\n".join(names_list)
-            await message.reply(response)
+            await message.reply("__**oomf list**__\n" + "\n".join(names_list))
 
         elif item_name == "oomf":
-            valid_keys = [key for key in give_items.keys() if key != "marcie"]
-            random_oomf = random.choice(valid_keys)
-            item = random.choice(give_items[random_oomf])
-            choice = random.choice(item["content"])
-            if item["type"] == "text":
-                await message.reply(choice)
-
-            elif item["type"] == "file":
-                if os.path.exists(choice):
-                    file = discord.File(choice)
-                    await message.reply(file=file)
-                else:
-                    await message.reply("guh something went wrong")
-
-            elif item["type"] == "gif":
-                if choice.startswith("http"):
-                    await message.reply(choice)
-                elif os.path.exists(choice):
-                    file = discord.File(choice)
-                    await message.reply(file=file)
-                else:
-                    await message.reply("guh something went wrong")
-
-            elif item["type"] == "url":
-                await message.reply(choice)
-
+            item, choice = pick_item(random_oomf_name())
+            await deliver(message.reply, item, choice)
 
         elif item_name in give_items:
-            item = random.choice(give_items[item_name])
-            choice = random.choice(item["content"])
-
-            if item["type"] == "text":
-                await message.reply(choice)
-
-            elif item["type"] == "file":
-                if os.path.exists(choice):
-                    file = discord.File(choice)
-                    await message.reply(file=file)
-                else:
-                    await message.reply("guh something went wrong")
-
-            elif item["type"] == "gif":
-                if choice.startswith("http"):
-                    await message.reply(choice)
-                elif os.path.exists(choice):
-                    file = discord.File(choice)
-                    await message.reply(file=file)
-                else:
-                    await message.reply("guh something went wrong")
-
-            elif item["type"] == "url":
-                await message.reply(choice)
-
+            item, choice = pick_item(item_name)
+            await deliver(message.reply, item, choice)
 
     elif "carter" in message.content.lower() and message.channel.id in allowed_cat_channels:
         c_random = random.randint(1,7)
@@ -841,10 +769,10 @@ async def on_message(message):
 
         # Check if the content belongs to the guessed person
         for entry in give_items[guess]:
-            if entry["type"] == "text" and posted_content in entry["content"]:
+            if entry.get("type") == "text" and posted_content in entry["content"]:
                 await message.add_reaction("✅")
                 return
-            elif entry["type"] == "file":
+            elif entry.get("type") == "file":
                 for path in entry["content"]:
                     if os.path.basename(path) == os.path.basename(posted_content):
                         await message.add_reaction("✅")
@@ -1202,35 +1130,12 @@ async def roulette(ctx: commands.Context):
     if not matched_person:
         return
 
-    available_items = matched_person[1:]
-
+    available_items = [e for e in matched_person if "content" in e]
     if not available_items:
         return
 
-    random_item = random.choice(available_items)
-
-    if not random_item.get("content"):
-        return
-
-    choice = random.choice(random_item["content"])
-    item_type = random_item.get("type")
-
-    # Send the selected item
-    if item_type == "text":
-        await ctx.send(choice)
-
-    elif item_type in ("file", "gif"):
-        if item_type == "gif" and choice.startswith("http"):
-            await ctx.send(choice)
-
-        elif os.path.exists(choice):
-            await ctx.send(file=discord.File(choice))
-
-        else:
-            await ctx.send("Guh, something went wrong.")
-
-    elif item_type == "url":
-        await ctx.send(choice)
+    item = random.choice(available_items)
+    await deliver(ctx.send, item, random.choice(item["content"]))
 
 @bot.hybrid_command(name='tf2status', description="Show current TF2 server status")
 async def tf2status(ctx: commands.Context):
